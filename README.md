@@ -48,7 +48,9 @@ Developer based in Prague, focused on **cybersecurity**, **systems**, and **appl
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SimpleCarrot42&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=FF8A3D&icon_color=FF8A3D&text_color=C9D1D9&bg_color=0D1117&ring_color=FF8A3D" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=SimpleCarrot42&hide_border=true&background=0D1117&ring=FF8A3D&fire=FF8A3D&currStreakNum=FF8A3D&currStreakLabel=FF8A3D&sideNums=70A5FD&sideLabels=70A5FD&dates=8B949E" alt="GitHub streak" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SimpleCarrot42&theme=tokyonight" alt="GitHub profile summary — contributions, repositories, location" />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SimpleCarrot42&theme=tokyonight" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SimpleCarrot42&theme=tokyonight" alt="Top languages by repository" />
 
 </div>
